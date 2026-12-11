@@ -1,0 +1,18 @@
+# Sources and observation window
+
+**11 December 2026, 02:14 UTC.** The replay requests the preceding 24 hours and excludes the minute still trading at cutoff. API responses were captured between 02:14:36 and 02:16:25 UTC. All four pools quote native Solana USDC. Prices use USDC per base token.
+
+| Solana USDC pool | Venue | Traded minutes | Observed swaps retained | Pool swaps in trailing 24h at retrieval |
+| --- | --- | ---: | ---: | ---: |
+| [JUP](https://www.geckoterminal.com/solana/pools/HfgjZDmexhFVD28Vkb1NbQwWeXP3uDcVTLPjSGHmRHhL) | Meteora | 227 | 300 | 641 |
+| [BONK](https://www.geckoterminal.com/solana/pools/8QaXeHBrShJTdtN1rWCccBxpSVvKksQ2PCu5nufb2zbk) | Orca | 194 | 300 | 383 |
+| [PYTH](https://www.geckoterminal.com/solana/pools/6UJJapjaWALGfDckjxPk6SgMtv4fuvPsmx3WPxc9VTEx) | Meteora | 99 | 155 | 155 |
+| [Wrapped SOL](https://www.geckoterminal.com/solana/pools/BVRbyLjjfSBcoyiYFuxbgKYnWuiFaF9CSXEa5vdSZ9Hh) | Meteora | 211 | 299 | 539 |
+
+On-chain data provided by [GeckoTerminal](https://www.geckoterminal.com). The collector verifies both token mints, derives trade side and effective price from the actual base and quote amounts, and retains signatures. The public endpoint returns at most the latest 300 swaps from the past 24 hours. One SOL swap fell after the common cutoff. Sparse minutes, truncated tape and insufficient follow-up limit what an exit test can establish. Pool liquidity shown at retrieval supplies no historical quote guarantee. [Candles](https://docs.coingecko.com/demo/reference/pool-ohlcv-contract-address) · [Pool swaps](https://docs.coingecko.com/reference/pool-trades-contract-address)
+
+Price data provided by [CoinGecko](https://www.coingecko.com). The global reference uses each token's USD price divided by the most recent earlier or coincident USDC/USD observation, with a ten-minute maximum gap. Wrapped SOL uses the SOL market series. A one-day request generally returns five-minute observations. At the cutoff, the latest eligible reference was 30 seconds old for JUP, 20 seconds for BONK and four minutes for PYTH and SOL. These ages describe the observed market timestamps. Historical readings can be revised, and live distribution delay cannot be reconstructed from this capture. [CoinGecko market chart](https://docs.coingecko.com/demo/reference/coins-id-market-chart)
+
+**Chain cross-check.** Solana's finalized transaction RPC returned successful receipts for slots 479844763, 479846443 and 479873463, with matching timestamps in the pool tape. Their whole-transaction network fees were 5,000, 9,501 and 435,786 lamports respectively. Routed transactions can contain several swaps. A specific trader's additional slippage or network cost therefore remains a scenario input. [SOL example entry](https://solscan.io/tx/2j3C8AcYKwLqz7TTC7nCTSrCysTWos86HUmxPEapitCfRXdR26MxYHSS9uCwfDxWbBSaqz7r737PgnGxb4F4uaeo) · [SOL subsequent sale](https://solscan.io/tx/497C8qsFJc33t3X54MUpXQckCMp2e7XqcxXVYYwZLkJUZ5XFemUxtdFZebSSj5NkSsdQKwHR3naD7XEyKVVfJRhG) · [JUP example entry](https://solscan.io/tx/4tZgG5eVSQhJKh5shSV8yYVxdiJGGJKSfni4qaNfeXCYMd3k31XbxVzniURHPZqopFsbmbD9NqSP1A5PEBrjpUMY) · [Solana transaction API](https://solana.com/docs/rpc/http/gettransaction)
+
+The public release contains source code and original analytical outputs. Raw provider responses and full normalized tapes are kept local. Each new collection is subject to the provider's applicable plan and terms. [CoinGecko licensing guidance](https://support.coingecko.com/articles/1043089972-what-are-the-differences-between-commercial-and-custom-licenses) · [Attribution guide](https://brand.coingecko.com/resources/attribution-guide)
