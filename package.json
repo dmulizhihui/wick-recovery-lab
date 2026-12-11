@@ -1,0 +1,15 @@
+{
+  "name": "wick-recovery-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "After-cost recovery replay for downside wicks in Solana liquidity pools.",
+  "license": "MIT",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/serve.mjs",
+    "test": "node --test",
+    "compile": "node scripts/compile-evidence.mjs"
+  },
+  "engines": { "node": ">=20" }
+}

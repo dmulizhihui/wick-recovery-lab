@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.openai/*
+!.openai/hosting.json
+.env
+.env.*
+!.env.example
+.cache/
+raw/
+observations*.json
+__pycache__/
+*.pyc
+*.log
+*.pem
+*.key
+*.webm
+.DS_Store
