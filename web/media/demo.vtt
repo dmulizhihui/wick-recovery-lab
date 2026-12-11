@@ -1,0 +1,49 @@
+WEBVTT
+
+00:00.320 --> 00:06.463
+If you bought the dip, how long would it take to get your money back after
+fees and slippage?
+
+00:06.800 --> 00:16.548
+Wick Recovery Lab matches GeckoTerminal swaps with historical CoinGecko
+prices. Here is a 10 USDC trade in the SOL pool.
+
+00:16.548 --> 00:26.726
+Six wicks qualified. Only one had a later buy big enough for our ticket.
+That 100% represents just one observed entry.
+
+00:27.080 --> 00:35.863
+Each dot is a sell large enough to cover the position. The first one above
+break-even came six minutes and two seconds after the buy.
+
+00:35.863 --> 00:45.166
+Best net proceeds were 10.0092 USDC. The two links open the actual buy and
+sell transactions.
+
+00:45.520 --> 00:53.513
+Keep those swaps and raise execution costs. Even the best sell now returns
+less than 10 USDC.
+
+00:53.513 --> 00:57.222
+The same wick no longer recovers within an hour.
+
+00:57.560 --> 01:06.123
+Switch to Jupiter at standard costs. Two entries had a buy witness. Neither
+recovered in sixty minutes.
+
+01:06.123 --> 01:08.967
+Both stay in the denominator.
+
+01:09.320 --> 01:17.083
+What if your order was waiting before the wick? Posted limit requires a buy
+at your price or better during the wick minute.
+
+01:17.083 --> 01:21.442
+In this SOL sample, no trade met that test.
+
+01:21.800 --> 01:30.378
+These are other traders’ swaps. They show what the tape supports. They
+cannot prove that your own order would have filled.
+
+01:30.378 --> 01:36.122
+Change the pool, size or costs to see which assumption changes the answer.
