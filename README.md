@@ -2,7 +2,7 @@
 
 A research workbench for a specific execution question: after a downside wick in a Solana liquidity pool, when did an observed sell of sufficient size first cover the modeled buy, fees and slippage?
 
-[Open the live replay](https://wick-recovery-lab.ardent-auk-4840.chatgpt.site/) · [Methodology](docs/METHODOLOGY.md) · [Sources and transaction receipts](docs/SOURCES.md)
+[Open the live replay](https://wick-recovery-lab.ardent-auk-4840.chatgpt.site/) · [96-second demo on X](https://x.com/zhih85608446/status/2131216889338855909) · [Direct video player](https://wick-recovery-lab.ardent-auk-4840.chatgpt.site/demo.html) · [Methodology](docs/METHODOLOGY.md) · [Sources and transaction receipts](docs/SOURCES.md)
 
 Built from scratch in December 2026 for the CoinGecko × Superteam Long Tail hackathon, Analytics, Data & Media track. The public project uses a reproducible snapshot. It requires no wallet, exchange account or credentials to run.
 
